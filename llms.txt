@@ -1,6 +1,6 @@
 # Li Liu
 
-> Li Liu is a Ph.D. candidate in Computer Science and Engineering at UC Santa Cruz, advised by Prof. Leilani H. Gilpin. Li studies spatial intelligence in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough. Li has interned three times as an Applied Scientist at Amazon and is on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles.
+> Li Liu is a Ph.D. candidate in Computer Science and Engineering at UC Santa Cruz, advised by Prof. Leilani H. Gilpin. Li studies spatial reasoning in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough. Li has interned three times as an Applied Scientist at Amazon and is on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles.
 
 Homepage: https://leolee7.github.io/ · Email: lliu112@ucsc.edu · Google Scholar: https://scholar.google.com/citations?user=hLHzhqkAAAAJ · GitHub: https://github.com/LeoLee7 · CV: https://leolee7.github.io/files/Li_Liu_resume.pdf
 

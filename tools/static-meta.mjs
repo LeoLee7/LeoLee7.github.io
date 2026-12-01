@@ -9,7 +9,7 @@ import { PUBS, PROJECTS, HEADLINE, VENUE, SCHOLAR } from "../assets/js/content.j
 const SITE = "https://leolee7.github.io/";
 const strip = s => s.replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ");
 const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const BIO = "Li Liu is a Ph.D. candidate in Computer Science and Engineering at UC Santa Cruz, advised by Prof. Leilani H. Gilpin. Li studies spatial intelligence in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough. Li has interned three times as an Applied Scientist at Amazon and is on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles.";
+const BIO = "Li Liu is a Ph.D. candidate in Computer Science and Engineering at UC Santa Cruz, advised by Prof. Leilani H. Gilpin. Li studies spatial reasoning in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough. Li has interned three times as an Applied Scientist at Amazon and is on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles.";
 const POINTS = [
   "Perceive: vision-language models answer even when an image cannot support an answer; Right This Way (NeurIPS 2024) trains them to say how to move the camera instead.",
   "Represent: language models read spatial layouts far better than they build them; learning to build layouts improves their spatial reasoning (Learning to Draw ASCII, COLM 2026).",
@@ -24,7 +24,7 @@ const person = {
   affiliation: { "@type": "CollegeOrUniversity", name: "University of California, Santa Cruz" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Zhejiang University" },
   sameAs: SAME, description: BIO,
-  knowsAbout: ["Spatial intelligence", "Multimodal large language models", "Vision-language models", "AI agents", "Spatial reasoning", "Tactile interfaces", "Haptics", "Accessibility", "Human-in-the-loop systems", "Conformal prediction"],
+  knowsAbout: ["Spatial reasoning", "Multimodal large language models", "Vision-language models", "AI agents", "Tactile interfaces", "Haptics", "Accessibility", "Human-in-the-loop systems", "Conformal prediction"],
 };
 const papers = PUBS.filter(p => url(p)).map(p => ({
   "@type": "ScholarlyArticle", headline: strip(p.t), author: p.a.replace(/\*/g, "").split(/,\s*/).map(n => ({ "@type": "Person", name: n })),

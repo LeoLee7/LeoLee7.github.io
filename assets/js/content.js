@@ -23,7 +23,7 @@ export const VENUE = {
 export const TIER = { "NeurIPS": 1, "COLM": 1, "MICCAI": 2, "ACM TIST": 2, "IEEE TIM": 3, "IEEE Sensors": 3, "ICASSP": 3,
   "WWW": 4, "WSDM": 4, "ASSETS": 4, "EJR Open": 4, "Sensors": 5, "arXiv": 6, "Under review": 6 };
 
-export const TOPICS = [["acc", "Touch and accessibility"], ["spa", "Spatial intelligence"], ["llm", "Language and vision models"], ["hai", "Agents and human-in-the-loop"], ["hea", "Health and sensing"]];
+export const TOPICS = [["acc", "Touch and accessibility"], ["spa", "Spatial reasoning"], ["llm", "Language and vision models"], ["hai", "Agents and human-in-the-loop"], ["hea", "Health and sensing"]];
 
 export const SCHOLAR = "https://scholar.google.com/citations?user=hLHzhqkAAAAJ";
 
@@ -337,7 +337,7 @@ export const THEMES = [
 ];
 
 export const GROUPS = [
-  ["spa", "Spatial intelligence", "Benchmarks, data, and training methods for spatial intelligence in language and vision-language models."],
+  ["spa", "Spatial reasoning", "Benchmarks, data, and training methods for spatial reasoning in language and vision-language models."],
   ["acc", "Touch and accessibility", "Tactile, audio-haptic, and touch-grounded systems that help blind and low-vision people understand places."],
   ["hai", "Agents and human-in-the-loop", "Agent systems, human-in-the-loop tools, and surveys on people working with AI."],
   ["tml", "Trustworthy ML", "Conformal prediction and robust training for reliable predictions."],
@@ -350,7 +350,7 @@ export const PRIMARY = [["Learning to Draw", "spa"], ["Right This Way", "spa"], 
 export const EDU_THEME = [
   { logo: "zju", deg: `B.S., Chu Kochen Honors College, Zhejiang University`, org: "2015 to 2019", theme: "Spatial interaction" },
   { logo: "zju", deg: `M.Eng., Control Science and Engineering, Zhejiang University`, org: "2019 to 2022", theme: "Biosensors" },
-  { logo: "ucsc", deg: `Ph.D., Computer Science and Engineering, UC Santa Cruz`, org: "Advised by Leilani H. Gilpin, Sep 2022 to May 2027", theme: "Spatial intelligence in multimodal models and agents" },
+  { logo: "ucsc", deg: `Ph.D., Computer Science and Engineering, UC Santa Cruz`, org: "Advised by Leilani H. Gilpin, Sep 2022 to May 2027", theme: "Spatial reasoning in multimodal models and agents" },
 ];
 
 export const VIDEOS = { touchingspace: { id: "SRBqu2IxBNY", thumb: "yt_ts" }, "skills-on-board": { id: "G_XJpzWnH_c", thumb: "yt_sob" }, "lotus-pavilion": { id: "9G6kR8N1WFM", thumb: "yt_lotus" }, ser: { id: "gwKzpr1FuOM", thumb: "yt_ser" }, "tactile-annotation": { id: "4KqVa0DeqdM", thumb: "yt_tactile" } };

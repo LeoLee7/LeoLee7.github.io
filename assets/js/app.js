@@ -308,7 +308,7 @@ function renderAbout() {
       <div>
         <h1>Li Liu</h1>
         <div class="role">Ph.D. Candidate, Computer Science and Engineering, UC Santa Cruz</div>
-        <p>I am fortunate to be advised by <a href="https://people.ucsc.edu/~lgilpin/">Prof. Leilani H. Gilpin</a>. I study spatial intelligence in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough.</p>
+        <p>I am fortunate to be advised by <a href="https://people.ucsc.edu/~lgilpin/">Prof. Leilani H. Gilpin</a>. I study spatial reasoning in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough.</p>
         <ul class="bio-pts">
           <li><b>Perceive.</b> Vision-language models answer even when an image cannot support an answer; I trained them to say how to move the camera instead (<a href="https://arxiv.org/abs/2411.00394">NeurIPS 2024</a>).</li>
           <li><b>Represent.</b> Language models read spatial layouts far better than they build them; learning to build layouts improves their spatial reasoning (<a href="https://arxiv.org/abs/2604.14641">COLM 2026</a>).</li>
@@ -347,7 +347,7 @@ function renderProjects() {
   };
   document.getElementById("p-projects").innerHTML = `
     <h1>Projects</h1>
-    <p class="pstate">I work on spatial intelligence for multimodal models and agents, and on how agents and people guide each other.</p>
+    <p class="pstate">I work on spatial reasoning for multimodal models and agents, and on how agents and people guide each other.</p>
     <div class="pwrap"><div class="prail"><nav class="psnav" aria-label="Project categories"><span class="psnav-h">Categories</span>${THEMES.map(([k, h, , ks, , nav]) => `<button class="text" data-sec="${k}">${nav || h}<span class="n">${inTheme(k, ks).length}</span></button>`).join("")}</nav></div><div>
     ${THEMES.map(([k, h, d, ks, q]) => q
       ? `<section class="ptheme main" id="sec-${k}"><div class="pch"><h2 class="pgh">${h}</h2><span class="pfield">${q}</span><p class="pgd">${d}</p></div><div class="pgrid">${inTheme(k, ks).map(card).join("")}</div></section>`
