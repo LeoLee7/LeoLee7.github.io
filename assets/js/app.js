@@ -308,13 +308,14 @@ function renderAbout() {
       <div>
         <h1>Li Liu</h1>
         <div class="role">Ph.D. Candidate, Computer Science and Engineering, UC Santa Cruz</div>
-        <p>I am fortunate to be advised by <a href="https://people.ucsc.edu/~lgilpin/">Prof. Leilani H. Gilpin</a>. I study spatial reasoning in multimodal models and the agents built on them: how models perceive space, build an internal map of it, and act when what they see is not enough.</p>
+        <div class="job"><svg class="smile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14.2c1 1.4 2.4 2.1 4 2.1s3-.7 4-2.1"/><circle cx="9" cy="9.6" r="1.1" class="eye"/><circle cx="15" cy="9.6" r="1.1" class="eye"/></svg><span>I am on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles in multimodal models, spatial reasoning, and agents. Happy to chat!</span></div>
+        <p>I am fortunate to be advised by <a href="https://people.ucsc.edu/~lgilpin/">Prof. Leilani H. Gilpin</a>. My research aligns multimodal agents with human intuition: evaluating abilities that are hard to define, training models to close the gap, and evolving the evaluation as both sides change. I work on spatial reasoning in vision-language models and LLM agents:</p>
         <ul class="bio-pts">
-          <li><b>Perceive.</b> Vision-language models answer even when an image cannot support an answer; I trained them to say how to move the camera instead (<a href="https://arxiv.org/abs/2411.00394">NeurIPS 2024</a>).</li>
-          <li><b>Represent.</b> Language models read spatial layouts far better than they build them; learning to build layouts improves their spatial reasoning (<a href="https://arxiv.org/abs/2604.14641">COLM 2026</a>).</li>
-          <li><b>Act.</b> I built from zero a real-time voice-and-touch agent on Gemini native audio that grounds each answer in the place under the user's finger on a map, and tested it in studies with 14 blind and low-vision adults (<a href="https://arxiv.org/abs/2609.36404">TouchingSpace</a>).</li>
+          <li><b>Post-training multimodal models for spatial reasoning.</b> Building benchmarks and training data, then training vision-language models to say which way to move the camera and language models to draw spatial layouts in ASCII. <span class="bp-w"><a href="#project-right-this-way">Right This Way</a> (NeurIPS 2024) · <a href="#project-ascii">Learning to Draw ASCII</a> (COLM 2026)</span></li>
+          <li><b>Aligning evaluation with human judgment.</b> Tracing agent failures to the agent, the task, or the benchmark itself, and building a taxonomy of unlabeled customer-service conversations that people check against the source. <span class="bp-w">Failure tracing (Amazon internship, 2026) · <a href="#project-pattern-insights">Pattern Insights</a> (WWW 2026 Demo)</span></li>
+          <li><b>Real-time voice agents.</b> Building a voice-and-touch agent on Gemini native audio that answers from the map under the user's finger. <span class="bp-w"><a href="#project-touchingspace">TouchingSpace</a> (arXiv 2026)</span></li>
+          <li><b>Agent and LLM systems.</b> Storing agent skills as structured, versioned data that people can trace and edit, and building search grounded in customer reviews. <span class="bp-w"><a href="#project-skills-on-board">Skills on Board</a> (WSDM 2027 Demo) · <a href="#project-ser">SER</a> (Amazon internship, 2024)</span></li>
         </ul>
-        <div class="job"><svg class="smile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14.2c1 1.4 2.4 2.1 4 2.1s3-.7 4-2.1"/><circle cx="9" cy="9.6" r="1.1" class="eye"/><circle cx="15" cy="9.6" r="1.1" class="eye"/></svg><span>I am on the 2027 job market for Research Scientist, Applied Scientist, and ML Engineer roles. Happy to chat!</span></div>
       </div>
       <div class="me">
         <img class="portrait" src="${AVATAR}" alt="Portrait of Li Liu">
